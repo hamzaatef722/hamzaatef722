@@ -49,7 +49,7 @@ More work is available on my [portfolio](https://hamza-atef-portfolio.vercel.app
 ## GitHub Activity
 
 <p>
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=hamzaatef722&theme=dark&hide_border=true&include_all_commits=true&count_private=false" />
+ 
   <img height="170" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=hamzaatef722&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact&hide=liquid" />
 </p>
 
